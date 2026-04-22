@@ -1,0 +1,5 @@
+C:\Users\Ankit Prasad\Desktop\Backend Oriented Project\anomaly-detector\src\main\java\com\selfhealing\detector\AnomalyDetectorApplication.java
+C:\Users\Ankit Prasad\Desktop\Backend Oriented Project\anomaly-detector\src\main\java\com\selfhealing\detector\consumer\AnomalyDetectionConsumer.java
+C:\Users\Ankit Prasad\Desktop\Backend Oriented Project\anomaly-detector\src\main\java\com\selfhealing\detector\model\AlertEvent.java
+C:\Users\Ankit Prasad\Desktop\Backend Oriented Project\anomaly-detector\src\main\java\com\selfhealing\detector\model\MetricEvent.java
+C:\Users\Ankit Prasad\Desktop\Backend Oriented Project\anomaly-detector\src\main\java\com\selfhealing\detector\service\SlidingWindowMetrics.java
